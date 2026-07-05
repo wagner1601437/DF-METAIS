@@ -1,0 +1,23 @@
+{
+  "name": "DF METAIS",
+  "short_name": "DF METAIS",
+  "description": "Consulta de preços e controle de estoque de acessórios para cortinas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1628",
+  "theme_color": "#0a1628",
+  "icons": [
+    {
+      "src": "/brand/df-metais-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/df-metais-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
